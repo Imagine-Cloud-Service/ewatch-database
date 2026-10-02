@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "title": "Stickman: The Glitch",
+        "type": "series",
+        "genre": "Sci-Fi",
+        "year": 2026,
+        "rating": "8.9",
+        "quality": "1080p HDR",
+        "description": "A trio of stickman heroes faces a mysterious glitch that is tearing their world apart.",
+        "posterUrl": "https://i.ibb.co/XrCcz2zj/theglitch-1-1.png",
+        "backdropUrl": "https://i.ibb.co/wk61JXz/theglitch-1.png",
+        "seasons": [
+            {
+                "season": 1,
+                "episodes": [
+                    {
+                        "episode": 1, 
+                        "title": "The Glitch Begins", 
+                        "duration": "47s", 
+                        "driveId": "1aTKmwwbA6yv-HkB86Bs6J79ycdW5xmIs"
+                    }
+                ]
+            }
+        ]
+    }
+]
