@@ -15,10 +15,10 @@
                 "season": 1,
                 "episodes": [
                     {
-                        "episode": 1, 
-                        "title": "The Glitch Begins", 
-                        "duration": "47s", 
-                        "driveId": "1aTKmwwbA6yv-HkB86Bs6J79ycdW5xmIs"
+                        "episode": 1,
+                        "title": "The Glitch Begins",
+                        "duration": "47s",
+                        "vimeoUrl": "https://vimeo.com/1252721475?fl=tl&fe=ec"
                     }
                 ]
             }
