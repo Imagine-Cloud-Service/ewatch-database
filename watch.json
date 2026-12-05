@@ -23,5 +23,18 @@
                 ]
             }
         ]
-    }
+    },
+    {
+        "title": "Soccer 27 Trailer",
+        "type": "movie",
+        "genre": "Documentary",
+        "year": "2026",
+        "rating": "9.0",
+        "quality": "4K HDR",
+        "duration": "Short",
+        "posterUrl": "https://i.ibb.co/MD1KjTxk/soccer-27-cover-landscape-1920x1080.png",
+        "backdropUrl": "https://i.ibb.co/MD1KjTxk/soccer-27-cover-landscape-1920x1080.png",
+        "description": "Episode 1 of The Glitch.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Io7YoLBG9z4"
+}
 ]
